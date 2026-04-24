@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+!**/src/**/build/
+!**/gradle/wrapper/
+
+# Kotlin
+.kotlin/
+kotlin-js-store/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# macOS
+.DS_Store
+
+# Local env
+local.properties
